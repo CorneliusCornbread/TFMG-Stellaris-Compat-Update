@@ -139,7 +139,7 @@ public class RadioactiveGeneratorBlockEntity extends ElectricBlockEntity {
     }
 
     @Override
-    public int powerGeneration() {
+    public float powerGeneration() {
         float lifeFraction = (float) burnTimeLeft / burnTimeTotal;
         double maxDecay = TFMGStellarisCompatConfigs.common().rtgConfig.maxRTGPowerDecay.get();
         float decayFactor = (float) ((1.0f - maxDecay) + (maxDecay * lifeFraction));

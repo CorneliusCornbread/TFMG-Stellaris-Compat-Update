@@ -29,7 +29,7 @@ public class SolarPanelBlockEntity extends ElectricBlockEntity {
     }
 
     @Override
-    public int powerGeneration() {
+    public float powerGeneration() {
         if (level.isClientSide || level.isNight() || !level.canSeeSkyFromBelowWater(worldPosition.above())) {
             return 0;
         }

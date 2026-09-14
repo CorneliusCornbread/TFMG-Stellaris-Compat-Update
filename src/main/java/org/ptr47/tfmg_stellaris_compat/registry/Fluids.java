@@ -11,7 +11,7 @@ public class Fluids {
     public static final FluidEntry<VirtualFluid> OXYGEN =
             REGISTRATE.gasFluid("oxygen", 0xffb3e6ff)
                       .lang("Oxygen")
-                      .tag(TFMGTags.TFMGFluidTags.GAS.tag)
+                      .tag(TFMGTags.Fluids.GAS.tag)
                       .bucket()
                       .lang("Oxygen Tank")
                       .tag(AllTags.commonItemTag("buckets/oxygen"))

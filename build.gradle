@@ -113,7 +113,7 @@ dependencies {
     compileOnly("dev.engine-room.flywheel:flywheel-neoforge-api-${minecraft_version}:${flywheel_version}")
     runtimeOnly("dev.engine-room.flywheel:flywheel-neoforge-${minecraft_version}:${flywheel_version}")
     implementation("com.tterrag.registrate:Registrate:${registrate_version}")
-    implementation("maven.modrinth:create-tfmg:${tfmg_version}")
+    implementation("maven.modrinth:hC1xYvnS:${tfmg_version}")
 
     implementation("maven.modrinth:architectury-api:ZxYGwlk0") // stellaris dependency
     implementation("maven.modrinth:potentials:SKrZ8DRi") // stellaris dependency
